@@ -1,0 +1,4 @@
+# apt packages (optional)
+# g++ is sometimes needed for xgboost build, but wheels exist for linux
+# If your deploy fails due to build tools, uncomment the next line.
+# g++
